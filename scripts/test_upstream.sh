@@ -127,7 +127,7 @@ name = "json_parity"
 version = "0.1.0"
 
 [dependencies]
-gleam_stdlib = ">= 1.0.0 and < 2.0.0"
+gleam_stdlib = ">= 1.3.0 and < 2.0.0"
 gleam_json = ">= 3.0.0 and < 4.0.0"
 $STDLIB_SHIM_DEP
 $JSON_SHIM_DEP
